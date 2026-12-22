@@ -2,8 +2,10 @@ name: publish
 
 on:
   push:
+    # Alliance compatibility pins are consumed from Git.
     tags:
       - '*'
+      - '!madara-*'
 
 jobs:
   publish:
