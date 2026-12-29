@@ -1,6 +1,6 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797176028448,
-  "repoUrl": "https://github.com/starkware-libs/cairo-vm",
+  "lastUpdate": 1798540128944,
+  "repoUrl": "https://github.com/madara-alliance/cairo-vm",
   "entries": {
     "Benchmark": [
       {
@@ -134140,6 +134140,42 @@ window.BENCHMARK_DATA = {
             "name": "parse program",
             "value": 5215042,
             "range": "± 221415",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "141148375+YairVaknin-starkware@users.noreply.github.com",
+            "name": "YairVaknin-starkware",
+            "username": "YairVaknin-starkware"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "968fcdb2cac277c1356dd8ff41d391012977e5c8",
+          "message": "Prepare for v4.1.0. (#2421)\n\nCo-authored-by: Codex (gpt-6.3-astra) <noreply@openai.com>",
+          "timestamp": "2026-12-16T09:53:07Z",
+          "tree_id": "301cda6974f6d95c326a03d1358af9ab73a164ef",
+          "url": "https://github.com/madara-alliance/cairo-vm/commit/968fcdb2cac277c1356dd8ff41d391012977e5c8"
+        },
+        "date": 1798540122418,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "initialize",
+            "value": 7134,
+            "range": "± 29",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse program",
+            "value": 6496005,
+            "range": "± 268120",
             "unit": "ns/iter"
           }
         ]
